@@ -3,8 +3,8 @@ import sys
 
 SENTENCE = (
     "Make each daily check-in advance a badge's visible tier (Bronze, Silver, Gold), "
-    "auto-minting the upgraded badge at every 7-day streak milestone, so members "
-    "check in daily to level the badge and mint each new tier they unlock."
+    "unlocking the right to mint the upgraded badge at every streak milestone, so "
+    "members check in daily to level the badge and claim each new tier they earn."
 )
 
 def main():
